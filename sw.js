@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aml-calc-v84-2026112901';
+const CACHE_NAME = 'aml-calc-v84-2026113001';
 const urlsToCache = [
     './',
     './index.html',
