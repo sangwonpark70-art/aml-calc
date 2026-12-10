@@ -1,7 +1,7 @@
 // UBO-PWA2 (2026-12-08): 자기 경로만 처리 · 화면(HTML)은 네트워크 우선(새 판 바로 반영, 끊기면 저장본) · 나머지는 자기 캐시 우선.
 // 같은 주소(sangwonpark70-art.github.io) 아래 다른 도구·다른 판을 가로채지 않는다. 배포 때 VERSION만 올린다.
 const PREFIX = "aml-calc-v84-";
-const VERSION = "2026120801";
+const VERSION = "2026121001";
 const CACHE = PREFIX + VERSION;
 const SCOPE = new URL("./", self.location).pathname;          // 이 sw.js가 있는 폴더
 const SKIP = ["v85-k3x9/", "agent/", "agent-pip-r8m2/"];                                           // 이 폴더 안이지만 다른 앱이 쓰는 하위 경로
